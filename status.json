@@ -1,0 +1,76 @@
+{
+  "generated_at": "2026-12-26T16:12:36Z",
+  "vantage": "github-actions",
+  "verdict": "ok",
+  "total": 8,
+  "up": 8,
+  "down": 0,
+  "run_url": "https://github.com/joshmeee/palavir-status/actions/runs/51973448885",
+  "down_names": [],
+  "results": [
+    {
+      "name": "Palavir.co",
+      "url": "https://palavir.co",
+      "code": 200,
+      "ms": 104,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "name": "FindGrants",
+      "url": "https://findgrants.io",
+      "code": 200,
+      "ms": 155,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "name": "GovBids",
+      "url": "https://govcontractdata.com",
+      "code": 200,
+      "ms": 93,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "name": "NewFilings",
+      "url": "https://newfilingalerts.com",
+      "code": 200,
+      "ms": 75,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "name": "OnePageAudit",
+      "url": "https://onepageaudit.com",
+      "code": 200,
+      "ms": 114,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "name": "Brighten",
+      "url": "https://hellobrighten.com",
+      "code": 200,
+      "ms": 143,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "name": "SkipEntry",
+      "url": "https://skipentry.com",
+      "code": 200,
+      "ms": 88,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "name": "Recon",
+      "url": "https://arearecon.com",
+      "code": 200,
+      "ms": 215,
+      "tries": 1,
+      "ok": true
+    }
+  ]
+}
